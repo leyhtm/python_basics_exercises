@@ -18,7 +18,7 @@ Accept student grades and calculate their average.
 
 Concepts Practiced
 
-Lists
-Conditional statements
-Arithmetic operations
-User input and output
+* Lists
+* Conditional statements
+* Arithmetic operations
+* User input and output

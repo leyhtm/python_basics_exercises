@@ -25,7 +25,7 @@ How to Run
 
 Run the Python program using:
 
-python exercise_1.py
+python seventh homework.py
 
 Learning Objectives
 

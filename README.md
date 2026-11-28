@@ -1,29 +1,45 @@
-# python_basics_exercises
-beginner Python exercises covering user input, formatted output, and basic arithmetic operations.
-# Python Basics Exercises
+Python Programming Exercises
 
-This repository contains introductory Python exercises completed as part of my programming coursework.
+This repository contains a collection of Python programming assignments completed as part of my programming coursework.
 
-## Exercise 1: Personal Information
-- Takes the user's name and age as input.
-- Displays the information using formatted strings.
+The exercises cover fundamental programming concepts, progressing from basic input/output operations to object-oriented programming and practical applications.
 
-**Concepts:** Variables, input(), int(), f-strings.
+Topics Covered
 
-## Exercise 2: Basic Arithmetic Operations
-- Takes two integers as input.
-- Performs addition, subtraction, multiplication, and division.
-- Displays the calculated results.
+* Python Fundamentals: Variables, data types, user input, and arithmetic operations.
+* Conditional Statements: Decision-making using if, elif, and else.
+* Loops: Iteration using for and while loops.
+* Data Structures: Lists, dictionaries, and string manipulation.
+* Functions: Creating reusable functions and working with parameters and return values.
+* File Handling: Reading, writing, and processing text files.
+* Error Handling: Managing exceptions and validating user input.
+* Object-Oriented Programming: Creating classes, attributes, and methods.
 
-**Concepts:** Arithmetic operators, integer data types, formatted output.
+Repository Structure
 
-## Technologies
-- Python 3
+Assignments are organized into separate folders:
 
-## How to Run
-1. Download the Python files.
-2. Install Python 3 if necessary.
-3. Run each file using Python.
+* Homework-01 – Input/Output and Arithmetic Operations
+* Homework-02 – Lists and Basic Calculations
+* Homework-03 – Conditional Statements and Strings
+* Homework-04 – Dictionaries and Menu-Based Programs
+* Homework-05 – Loops and Practical Applications
+* Homework-06 – File and List Operations
+* Homework-08 – Functions and File Handling
+* Homework-09 – Python Fundamentals
+* Homework-10 – Object-Oriented Programming
 
-## Learning Objectives
-Practice Python fundamentals, including user input, variables, data types, and arithmetic operations.
+Technologies
+
+* Python 3
+
+How to Run
+
+1. Download or clone this repository.
+2. Make sure Python 3 is installed.
+3. Navigate to the desired homework folder.
+4. Run the corresponding Python file.
+
+Purpose
+
+This repository documents my progress in learning Python and applying programming concepts through practical exercises.

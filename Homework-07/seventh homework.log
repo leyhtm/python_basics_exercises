@@ -1,0 +1,6 @@
+2026-11-03 04:11:51,303 - root - INFO - menu loaded successfully
+2026-11-03 04:11:51,304 - root - INFO - menu loaded successfully
+2026-11-03 04:12:14,197 - root - INFO - order: pizza
+2026-11-03 04:12:15,953 - root - WARNING - invalid item: jj
+2026-11-03 04:12:18,544 - root - INFO - costumer done his order 
+2026-11-03 04:12:18,544 - root - INFO - totalbill: 2500
